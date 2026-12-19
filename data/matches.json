@@ -1,11 +1,5 @@
 {
   "matches": [
-    {"id":"eng-1","league":"الدوري الإنجليزي الممتاز","status":"live","kickoff":"2026-12-19T15:00:00Z","home":{"name":"نيوكاسل يونايتد","logo":""},"away":{"name":"برينتفورد","logo":""},"score":{"home":1,"away":0},"channel":"beIN Sports 1","watchUrl":"#"},
-    {"id":"eng-2","league":"الدوري الإنجليزي الممتاز","status":"upcoming","kickoff":"2026-12-19T17:30:00Z","home":{"name":"ليفربول","logo":""},"away":{"name":"توتنهام","logo":""},"score":null,"channel":"beIN Sports 2","watchUrl":"#"},
-    {"id":"ita-1","league":"الدوري الإيطالي","status":"upcoming","kickoff":"2026-12-19T19:45:00Z","home":{"name":"إنتر ميلان","logo":""},"away":{"name":"نابولي","logo":""},"score":null,"channel":"beIN Sports 4","watchUrl":"#"},
-    {"id":"esp-1","league":"الدوري الإسباني","status":"upcoming","kickoff":"2026-12-19T20:00:00Z","home":{"name":"ريال مدريد","logo":""},"away":{"name":"إشبيلية","logo":""},"score":null,"channel":"beIN Sports 1","watchUrl":"#"},
-    {"id":"fra-1","league":"الدوري الفرنسي","status":"finished","kickoff":"2026-12-19T12:00:00Z","home":{"name":"باريس سان جيرمان","logo":""},"away":{"name":"مارسيليا","logo":""},"score":{"home":3,"away":1},"channel":"beIN Sports 5","watchUrl":"#"},
-    {"id":"ucl-1","league":"دوري أبطال أوروبا","status":"upcoming","kickoff":"2026-12-20T20:00:00Z","home":{"name":"مانشستر سيتي","logo":""},"away":{"name":"برشلونة","logo":""},"score":null,"channel":"beIN Sports 1","watchUrl":"#"},
-    {"id":"eng-3","league":"الدوري الإنجليزي الممتاز","status":"finished","kickoff":"2026-12-19T12:30:00Z","home":{"name":"أرسنال","logo":""},"away":{"name":"تشيلسي","logo":""},"score":{"home":2,"away":1},"channel":"beIN Sports 1","watchUrl":"#"}
+    {"id":"eng-1","league":"الدوري الإنجليزي الممتاز","status":"live","kickoff":"2026-12-19T15:00:00Z","home":{"name":"manchester-city","https://assets.football-logos.cc/logos/england/512x512/manchester-city.ef1fe757.png":""},"away":{"name":"Hull City","https://assets.football-logos.cc/logos/england/512x512/hull-city.423e44b7.png":""},"score":{"home":1,"away":0},"channel":"beIN Sports 1","watchUrl":"#"},
   ]
 }
