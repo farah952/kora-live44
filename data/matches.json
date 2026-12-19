@@ -1,0 +1,20 @@
+{
+  "matches": [
+    {"id":"eng-1","league":"الدوري الإنجليزي الممتاز","status":"live","kickoff":"2026-12-19T15:00:00Z","home":{"name":"نيوكاسل يونايتد","logo":""},"away":{"name":"برينتفورد","logo":""},"score":{"home":1,"away":0},"channel":"beIN Sports 1","watchUrl":"#"},
+    {"id":"eng-2","league":"الدوري الإنجليزي الممتاز","status":"upcoming","kickoff":"2026-12-19T17:30:00Z","home":{"name":"ليفربول","logo":""},"away":{"name":"توتنهام","logo":""},"score":null,"channel":"beIN Sports 2","watchUrl":"#"},
+    {"id":"ger-1","league":"الدوري الألماني","status":"live","kickoff":"2026-12-19T14:30:00Z","home":{"name":"بايرن ميونخ","logo":""},"away":{"name":"دورتموند","logo":""},"score":{"home":2,"away":2},"channel":"beIN Sports 3","watchUrl":"#"},
+    {"id":"ita-1","league":"الدوري الإيطالي","status":"upcoming","kickoff":"2026-12-19T19:45:00Z","home":{"name":"إنتر ميلان","logo":""},"away":{"name":"نابولي","logo":""},"score":null,"channel":"beIN Sports 4","watchUrl":"#"},
+    {"id":"esp-1","league":"الدوري الإسباني","status":"upcoming","kickoff":"2026-12-19T20:00:00Z","home":{"name":"ريال مدريد","logo":""},"away":{"name":"إشبيلية","logo":""},"score":null,"channel":"beIN Sports 1","watchUrl":"#"},
+    {"id":"fra-1","league":"الدوري الفرنسي","status":"finished","kickoff":"2026-12-19T12:00:00Z","home":{"name":"باريس سان جيرمان","logo":""},"away":{"name":"مارسيليا","logo":""},"score":{"home":3,"away":1},"channel":"beIN Sports 5","watchUrl":"#"},
+    {"id":"ucl-1","league":"دوري أبطال أوروبا","status":"upcoming","kickoff":"2026-12-20T20:00:00Z","home":{"name":"مانشستر سيتي","logo":""},"away":{"name":"برشلونة","logo":""},"score":null,"channel":"beIN Sports 1","watchUrl":"#"},
+    {"id":"caf-1","league":"دوري أبطال أفريقيا","status":"live","kickoff":"2026-12-19T15:30:00Z","home":{"name":"الأهلي","logo":""},"away":{"name":"الوداد الرياضي","logo":""},"score":{"home":0,"away":0},"channel":"beIN Sports 2","watchUrl":"#"},
+    {"id":"caf-2","league":"كأس الكونفدرالية","status":"upcoming","kickoff":"2026-12-19T18:00:00Z","home":{"name":"الزمالك","logo":""},"away":{"name":"نهضة بركان","logo":""},"score":null,"channel":"beIN Sports 3","watchUrl":"#"},
+    {"id":"ksa-1","league":"الدوري السعودي","status":"upcoming","kickoff":"2026-12-19T17:00:00Z","home":{"name":"الهلال","logo":""},"away":{"name":"النصر","logo":""},"score":null,"channel":"SSC 1","watchUrl":"#"},
+    {"id":"egy-1","league":"الدوري المصري","status":"finished","kickoff":"2026-12-19T11:00:00Z","home":{"name":"بيراميدز","logo":""},"away":{"name":"سيراميكا كليوباترا","logo":""},"score":{"home":2,"away":0},"channel":"ON Sport","watchUrl":"#"},
+    {"id":"mar-1","league":"الدوري المغربي","status":"live","kickoff":"2026-12-19T15:45:00Z","home":{"name":"الجيش الملكي","logo":""},"away":{"name":"الرجاء الرياضي","logo":""},"score":{"home":1,"away":1},"channel":"الرياضية المغربية","watchUrl":"#"},
+    {"id":"alg-1","league":"الدوري الجزائري","status":"upcoming","kickoff":"2026-12-19T16:00:00Z","home":{"name":"شباب بلوزداد","logo":""},"away":{"name":"مولودية الجزائر","logo":""},"score":null,"channel":"الجزائرية الرياضية","watchUrl":"#"},
+    {"id":"tun-1","league":"الدوري التونسي","status":"upcoming","kickoff":"2026-12-19T14:00:00Z","home":{"name":"الترجي التونسي","logo":""},"away":{"name":"الإفريقي","logo":""},"score":null,"channel":"الوطنية الرياضية","watchUrl":"#"},
+    {"id":"arg-1","league":"كأس الأرجنتين","status":"upcoming","kickoff":"2026-12-19T23:00:00Z","home":{"name":"بوكا جونيورز","logo":""},"away":{"name":"ريفر بليت","logo":""},"score":null,"channel":"ESPN","watchUrl":"#"},
+    {"id":"eng-3","league":"الدوري الإنجليزي الممتاز","status":"finished","kickoff":"2026-12-19T12:30:00Z","home":{"name":"أرسنال","logo":""},"away":{"name":"تشيلسي","logo":""},"score":{"home":2,"away":1},"channel":"beIN Sports 1","watchUrl":"#"}
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://koora-live.pages.dev/sitemap.xml
